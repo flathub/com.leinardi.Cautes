@@ -29,8 +29,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/leinardi/cautes.git",
-                    "tag": "v1.1.0",
-                    "commit": "b930727e9971ed71beaec15beb3ebdf80699b776",
+                    "tag": "v1.2.0",
+                    "commit": "924a35708541232f58ca4d7e194b2200ceb90ab1",
                     "disable-submodules": true
                 },
                 "cargo-sources.json",
